@@ -1,4 +1,4 @@
-**Wiki**
+**Welcome**
 * [Home](https://github.com/pseudoPixels/CloneCognition/wiki/)
 
 **User Manual**
