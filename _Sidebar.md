@@ -1,5 +1,5 @@
 **Wiki**
-* [Home]()
+* [Home](https://github.com/pseudoPixels/CloneCognition/wiki/)
 
 **User Manual**
-* [Usage Example]()
+* [Usage Examples](https://github.com/pseudoPixels/CloneCognition/wiki/User-Manual)
